@@ -633,7 +633,6 @@ tr:last-child td {
   .rule-columns {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
-
 }
 
 @media (max-width: 560px) {
@@ -655,8 +654,8 @@ tr:last-child td {
   h1 {
     font-size: 3rem;
   }
-
 }
+
 /* Layout para as regras em formato de mensagens */
 .message-list {
   display: flex;
@@ -684,4 +683,35 @@ tr:last-child td {
 .message-block ul:last-child,
 .message-block ol:last-child {
   margin-bottom: 0;
+}
+
+/* Menu de Abas de Conteúdo */
+.content-tabs {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 30px;
+  flex-wrap: wrap;
+}
+
+.content-tabs button {
+  padding: 12px 20px;
+  border: 1px solid var(--line);
+  background: var(--paper);
+  color: var(--ink);
+  border-radius: 8px;
+  font-weight: 800;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.content-tabs button.active {
+  background: var(--ink);
+  color: var(--paper);
+  border-color: var(--ink);
+}
+
+.content-tabs button:hover:not(.active) {
+  border-color: var(--red);
+  color: var(--red);
 }

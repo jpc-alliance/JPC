@@ -18,9 +18,6 @@
       </a>
       <nav aria-label="Main navigation">
         <a href="index.html#guias" data-i18n="navGuides">Guides</a>
-        <a href="#rules" data-i18n="areaRules">Fixed alliance rules</a>
-        <a href="#strategy" data-i18n="areaStrategy">Strategy and combat guides</a>
-        <a href="#events" data-i18n="areaEvents">Event guides and checklists</a>
       </nav>
       <div class="language-switcher" aria-label="Language">
         <button type="button" data-lang="en" class="active">EN</button>
@@ -38,15 +35,14 @@
         </p>
       </section>
 
-      <section class="article-index" aria-label="Guide index">
-        <a href="#rules" data-i18n="areaRules">Fixed alliance rules</a>
-        <a href="#strategy" data-i18n="areaStrategy">Strategy and combat guides</a>
-        <a href="#events" data-i18n="areaEvents">Event guides and checklists</a>
-        <a href="#equipment" data-i18n="areaEquipment">Hero equipment notes</a>
-      </section>
+      <nav class="content-tabs">
+        <button data-tab="rules" class="active">📜 Regras da Aliança</button>
+        <button data-tab="strategy">⚔️ Estratégia e Combate</button>
+        <button data-tab="events">📅 Eventos e Equipamentos</button>
+      </nav>
 
       <div class="lang-panel active" data-lang-panel="en">
-        <article class="guide-article" id="rules" data-section="rules">
+        <article class="guide-article" data-section="rules">
           <p class="eyebrow">Fixed content</p>
           <h2>Alliance rules and NAP</h2>
           <p>Below are the official leadership guidelines. Read them carefully to avoid penalties and keep alliance growth steady.</p>
@@ -107,7 +103,7 @@
           </div>
         </article>
 
-        <article class="guide-article" id="strategy" data-section="strategy">
+        <article class="guide-article" data-section="strategy" style="display: none;">
           <p class="eyebrow">Strategy</p>
           <h2>Scout reading and counter troops</h2>
           <p>Do not attack blindly. Before the rally, check the scout report and send the correct counter troops.</p>
@@ -171,7 +167,7 @@
           </div>
         </article>
 
-        <article class="guide-article" id="events" data-section="events">
+        <article class="guide-article" data-section="events" style="display: none;">
           <p class="eyebrow">Variable content</p>
           <h2>Event and preparation guides</h2>
           <p>These guides can change with kingdom strategy, event timing and leadership calls. Review them before competitive events.</p>
@@ -193,11 +189,8 @@
               <tr><td>Defense/Garrison</td><td>60%</td><td>20%</td><td>20%</td></tr>
             </tbody>
           </table>
-        </article>
 
-        <article class="guide-article" id="equipment" data-section="equipment">
-          <p class="eyebrow">Heroes</p>
-          <h2>Hero equipment notes</h2>
+          <h2 style="margin-top: 30px;">Hero equipment notes</h2>
           <div class="two-columns">
             <section><h3>Infantry</h3><p>Prioritize chest and gloves for HP. Helmet 30, chest 100, gloves 100, boots 30.</p></section>
             <section><h3>Cavalry and archers</h3><p>Prioritize lethality. Helmet 100, chest 30, gloves 30, boots 100.</p></section>
@@ -208,55 +201,89 @@
 
       <div class="lang-panel" data-lang-panel="pt">
         <article class="guide-article" data-section="rules">
-          <p class="eyebrow">Conteudo fixo</p>
-          <h2>Regras da alianca e NAP</h2>
-          <p>Abaixo estao as diretrizes oficiais enviadas pela lideranca. Leia com atencao para evitar penalidades e manter nosso crescimento constante.</p>
+          <p class="eyebrow">Conteúdo fixo</p>
+          <h2>Regras da aliança e NAP</h2>
+          <p>Abaixo estão as diretrizes oficiais enviadas pela liderança. Leia com atenção para evitar penalidades e manter nosso crescimento constante.</p>
           <div class="message-list">
-            <section class="message-block"><h3>1. Hierarquia e promocao</h3><p><strong>Entrada:</strong> todos os novos membros comecam como R2.</p><p><strong>R3:</strong> promocao com base no crescimento de poder e participacao ativa em eventos.</p><p><strong>R4:</strong> nomeado pelo R5 com base em confianca e contribuicao geral.</p></section>
-            <section class="message-block"><h3>2. Atividade e penalidades</h3><p><strong>Membros R4:</strong> 1 dia offline = rebaixado para R3.</p><p><strong>Membros R2 / R3:</strong> 2 dias offline = rebaixado para R1.</p><p><strong>Membros R1:</strong> 1 semana offline = expulso.</p><p class="compact-note">Se voce avisar a lideranca com antecedencia sobre sua ausencia, as penalidades nao se aplicam.</p></section>
-            <section class="message-block"><h3>3. Teleporte obrigatorio area do HQ</h3><p>Mova sua cidade para nosso territorio proximo ao Plain HQ.</p><ul><li>3 dias sem mover = rebaixado para R1.</li><li>1 semana sem mover = expulso.</li></ul><p class="callout-info">Verifique seu correio. Um Advanced Teleport foi enviado para todos completarem a mudanca.</p></section>
-            <section class="message-block"><h3>4. Regras do NAP do reino</h3><p>A JPC pertence ao NAP. E estritamente proibido atacar qualquer alianca membro.</p><p class="alliance-strip">LMG | SHE / she | LAO / lao | KBK / kbk | JPC / jpc | UNI</p><div class="rule-columns"><div><h4 class="danger-title">Nao atacar</h4><ul><li>Castelos.</li><li>Bandeiras flags.</li><li>Pontos de coleta tiles.</li></ul></div><div><h4 class="success-title">Alvos permitidos</h4><ul><li>Arsenal e Border Outpost.</li><li>Training Camp e Castle Battle.</li><li>Jogadores sem alianca no mapa.</li></ul></div></div></section>
-            <section class="message-block"><h3>5. Fortalezas Strongholds</h3><p>As fortalezas sao distribuidas entre as aliancas do NAP. A lideranca sempre avisara quais sao as nossas.</p><ul><li>Lute apenas pelas fortalezas designadas para a JPC.</li><li>Nao ataque nenhuma outra fortaleza no mapa.</li></ul></section>
+            <section class="message-block"><h3>1. Hierarquia e promoção</h3><p><strong>Entrada:</strong> todos os novos membros começam como R2.</p><p><strong>R3:</strong> promoção com base no crescimento de poder e participação ativa em eventos.</p><p><strong>R4:</strong> nomeado pelo R5 com base em confiança e contribuição geral.</p></section>
+            <section class="message-block"><h3>2. Atividade e penalidades</h3><p><strong>Membros R4:</strong> 1 dia offline = rebaixado para R3.</p><p><strong>Membros R2 / R3:</strong> 2 dias offline = rebaixado para R1.</p><p><strong>Membros R1:</strong> 1 semana offline = expulso.</p><p class="compact-note">Se você avisar a liderança com antecedência sobre sua ausência, as penalidades não se aplicam.</p></section>
+            <section class="message-block"><h3>3. Teleporte obrigatório área do HQ</h3><p>Mova sua cidade para nosso território próximo ao Plain HQ.</p><ul><li>3 dias sem mover = rebaixado para R1.</li><li>1 semana sem mover = expulso.</li></ul><p class="callout-info">Verifique seu correio. Um Advanced Teleport foi enviado para todos completarem a mudança.</p></section>
+            <section class="message-block"><h3>4. Regras do NAP do reino</h3><p>A JPC pertence ao NAP. É estritamente proibido atacar qualquer aliança membro.</p><p class="alliance-strip">LMG | SHE / she | LAO / lao | KBK / kbk | JPC / jpc | UNI</p><div class="rule-columns"><div><h4 class="danger-title">Não atacar</h4><ul><li>Castelos.</li><li>Bandeiras flags.</li><li>Pontos de coleta tiles.</li></ul></div><div><h4 class="success-title">Alvos permitidos</h4><ul><li>Arsenal e Border Outpost.</li><li>Training Camp e Castle Battle.</li><li>Jogadores sem aliança no mapa.</li></ul></div></div></section>
+            <section class="message-block"><h3>5. Fortalezas Strongholds</h3><p>As fortalezas são distribuídas entre as alianças do NAP. A liderança sempre avisará quais são as nossas.</p><ul><li>Lute apenas pelas fortalezas designadas para a JPC.</li><li>Não ataque nenhuma outra fortaleza no mapa.</li></ul></section>
           </div>
         </article>
 
-        <article class="guide-article" data-section="strategy">
-          <p class="eyebrow">Estrategia</p>
-          <h2>Leitura do batedor e contra-tropas</h2>
-          <p>Nao ataque as cegas. Antes do rally, veja o relatorio do batedor e envie a tropa correta de contra-ataque.</p>
-          <div class="counter-grid">
-            <div><span>Inimigo com mais arqueiros</span><strong>Enviar cavalaria</strong></div>
-            <div><span>Inimigo com mais infantaria</span><strong>Enviar arqueiros</strong></div>
-            <div><span>Inimigo com mais cavalaria</span><strong>Enviar infantaria</strong></div>
+        <article class="guide-article" data-section="strategy" style="display: none;">
+          <p class="eyebrow">Estratégia</p>
+          <h2>Leitura do Batedor (Scout) 🔍</h2>
+          <p>A leitura do batedor vai muito além de apenas olhar o tipo da tropa. Um bom scout analisa três pilares fundamentais antes do ataque:</p>
+          <ul>
+            <li><strong>Proporção de Tropas:</strong> Identifique a formação inimiga para bater no ponto cego (Pedra, Papel, Tesoura).</li>
+            <li><strong>Nível e Heróis:</strong> Veja os heróis alocados e o nível tecnológico. Uma marcha menor com heróis nível 5 destrói uma marcha cheia com heróis nível 1.</li>
+            <li><strong>Reforços:</strong> Avalie se a estrutura já está protegida por aliados inimigos.</li>
+          </ul>
+          <div class="counter-grid" style="margin-top: 15px;">
+            <div><span>🏹 Defesa com mais ARQUEIROS</span><strong>➡️ Entrar com CAVALARIA</strong></div>
+            <div><span>🛡️ Defesa com mais INFANTARIA</span><strong>➡️ Entrar com ARQUEIROS</strong></div>
+            <div><span>🐎 Defesa com mais CAVALARIA</span><strong>➡️ Entrar com INFANTARIA</strong></div>
           </div>
-          <p class="note">Fique atento aos comandos no chat antes de entrar no rally.</p>
+          <p class="note">Fiquem atentos aos comandos no chat para ajustar suas tropas antes de entrar no Rally. Vamos treinar isso!</p>
 
-          <h2>Herois para rallies e Bear Hunt</h2>
-          <p>Nao copie formacoes cegamente. Entenda o motivo por tras de cada escolha: o jogo filtra os bonus de suporte, entao o heroi certo ajuda todo o rally e o heroi errado pode bloquear um aliado mais forte.</p>
+          <h2 style="margin-top: 40px;">Heróis para Rally e Caça ao Urso</h2>
           <div class="two-columns hero-mode-grid">
-            <section class="hero-mode attack-mode"><h3>Modo ataque</h3><p><strong>Objetivo:</strong> maximizar dano bruto e quebrar a defesa inimiga o mais rapido possivel, especialmente no Urso e em estruturas inimigas.</p><ul class="hero-reason-list"><li><strong>Chenko:</strong> oferece letalidade, ajudando a destruir a defesa inimiga e sendo um dos melhores bonus de dano para rally.</li><li><strong>Yeonwoo:</strong> tambem oferece letalidade, excelente para empilhar pressao de dano bruto.</li><li><strong>Amane:</strong> oferece ataque, fazendo todos os esquadroes da marcha baterem mais forte.</li><li><strong>Marlin / Zoe:</strong> trazem chance de dano extra ou dano continuo, bons quando a meta e causar dano rapido em chefe ou estrutura.</li></ul></section>
-            <section class="hero-mode defense-mode"><h3>Modo defesa</h3><p><strong>Objetivo:</strong> aumentar sobrevivencia, HP e mitigacao para segurar guarnicoes por mais tempo e reduzir hospital.</p><ul class="hero-reason-list"><li><strong>Hilde:</strong> entrega ataque e defesa, um equilibrio forte para defesa ativa que tambem machuca.</li><li><strong>Saul:</strong> entrega defesa e HP, reduzindo perdas no primeiro impacto.</li><li><strong>Fahd:</strong> reduz o dano inimigo, enfraquecendo ataques contra toda a defesa.</li><li><strong>Helga / Jabel:</strong> podem cortar muito dano recebido quando a mitigacao ativa.</li><li><strong>Howard / Quinn:</strong> reduzem dano recebido de forma constante, deixando a guarnicao mais estavel.</li></ul></section>
+            <section class="hero-mode attack-mode">
+              <h3>⚔️ O Truque e Modo Ataque (Tomar estruturas / Caça ao Urso 🐻)</h3>
+              <p><strong>Objetivo:</strong> Maximizar dano bruto e quebrar a defesa inimiga o mais rápido possível.</p>
+              <ul class="hero-reason-list">
+                <li><strong>1. Chenko:</strong> +25% Letalidade. O melhor status para destruir a defesa inimiga.</li>
+                <li><strong>2. Yeonwoo:</strong> +25% Letalidade. Perfeito para empilhar dano bruto.</li>
+                <li><strong>3. Amane:</strong> +25% Ataque. Faz todos os esquadrões baterem mais forte.</li>
+                <li><strong>4. Marlin / Zoe:</strong> Chance de +50% de Dano ou dano contínuo (DOT).</li>
+              </ul>
+            </section>
+            
+            <section class="hero-mode defense-mode">
+              <h3>🛡️ Modo defesa</h3>
+              <p><strong>Objetivo:</strong> Aumentar sobrevivência, HP e mitigação para segurar guarnições por mais tempo e reduzir o hospital.</p>
+              <ul class="hero-reason-list">
+                <li><strong>Hilde:</strong> Entrega ataque e defesa, um equilíbrio forte para defesa ativa.</li>
+                <li><strong>Saul:</strong> Entrega defesa e HP, reduzindo perdas no primeiro impacto.</li>
+                <li><strong>Fahd:</strong> Reduz o dano inimigo, enfraquecendo ataques contra toda a defesa.</li>
+                <li><strong>Helga / Jabel:</strong> Cortam muito dano recebido quando a mitigação ativa.</li>
+                <li><strong>Howard / Quinn:</strong> Reduzem dano recebido de forma constante.</li>
+              </ul>
+            </section>
           </div>
-          <div class="message-block season-meta"><h3>Nota de investimento da Temporada 3</h3><ul><li><strong>Petra cavalaria:</strong> foco forte para F2P pelo Giro da Sorte. Boa para iniciar rallies e pode substituir Jabel para muitos jogadores.</li><li><strong>Eric infantaria:</strong> prioridade para lideres de guarnicao e spenders, porque reduz a velocidade de ataque inimiga e funciona como um escudo forte.</li><li><strong>Jaeger arqueiro:</strong> arriscado para F2P por ser caro e ter dano variavel. Guardar fragmentos miticos para depois pode ser melhor.</li></ul></div>
-          <div class="warning-box"><h3>Herois proibidos em rally</h3><p>Evite Forrest, Olive, Seth, Edwin e Diana nos primeiros slots. Eles sao de economia ou utilidade e podem roubar um slot de bonus de um heroi de combate melhor. Se nao tiver heroi certo, mande apenas tropas.</p></div>
-          <p>O lider usa os 3 melhores herois. Participantes dividem apenas 4 slots de bonus, e o jogo prioriza nivel de habilidade. Um heroi errado em nivel alto pode tirar o bonus de combate de um aliado.</p>
-          <div class="message-block bear-setup"><h3>Configuracao oficial Bear Hunt</h3><p><strong>Lider do rally:</strong> use seus 3 herois de combate mais fortes.</p><p><strong>Participantes:</strong> o primeiro heroi e o slot de suporte importante. Use um destes como primeiro heroi:</p><ol><li>Chenko + heroi forte + heroi forte.</li><li>Amadeus + heroi forte + heroi forte.</li><li>Yeonwoo + heroi forte + heroi forte.</li><li>Amane + heroi forte + heroi forte.</li><li>Hilde + heroi forte + heroi forte.</li><li><strong>Se nao tiver nenhum deles como primeiro heroi, mande apenas tropas.</strong></li></ol></div>
+          
+          <div class="message-block bear-setup">
+            <h3>🐻 Caça ao Urso e Regras de Rally</h3>
+            <p><strong>Líder do rally:</strong> Use seus 3 heróis de combate mais fortes.</p>
+            <p><strong>Participantes (Rally Joiner):</strong> O jogo filtra os bônus de suporte e prioriza o nível da habilidade. O 1º herói é o slot mais importante. Escolha uma das formações abaixo:</p>
+            <ol>
+              <li>Chenko + herói mais forte + herói mais forte.</li>
+              <li>Amadeus + herói mais forte + herói mais forte.</li>
+              <li>Yeonwoo + herói mais forte + herói mais forte.</li>
+              <li>Amane + herói mais forte + herói mais forte.</li>
+              <li>Hilde + herói mais forte + herói mais forte.</li>
+              <li><strong>Se não tiver nenhum deles: ENVIE APENAS TROPAS.</strong> 🚫 Sem heróis azuis 🚫 Sem Diana.</li>
+            </ol>
+          </div>
         </article>
 
-        <article class="guide-article" data-section="events">
-          <p class="eyebrow">Conteudo variavel</p>
-          <h2>Guias de eventos e preparacao</h2>
-          <p>Esses guias podem mudar conforme estrategia do reino, horario de evento e chamadas da lideranca. Revise antes de eventos competitivos.</p>
+        <article class="guide-article" data-section="events" style="display: none;">
+          <p class="eyebrow">Conteúdo variável</p>
+          <h2>Guias de eventos e equipamentos</h2>
+          <p>Esses guias podem mudar conforme a estratégia do reino e chamadas da liderança. Revise antes de eventos competitivos.</p>
           <div class="score-grid">
-            <section><h3>KVK build e tech</h3><p>1 minuto de speedup = 100 pts. 1 True Gold = 50.000 pts. Guarde pesquisas grandes para o dia certo.</p></section>
-            <section><h3>KVK herois</h3><p>1 Mithril = 150.000 pts. Gold Shard SSR = 10.000 pts. Exclusive Widget = 5.000 pts. Skill Books dao 0 pts.</p></section>
+            <section><h3>KVK Construção e Tech</h3><p>1 minuto de speedup = 100 pts. 1 True Gold = 50.000 pts. Guarde pesquisas grandes para o dia certo.</p></section>
+            <section><h3>KVK Heróis</h3><p>1 Mithril = 150.000 pts. Gold Shard SSR = 10.000 pts. Exclusive Widget = 5.000 pts. Skill Books dão 0 pts.</p></section>
             <section><h3>Tropas</h3><p>Promover T9 para T10 rende bons pontos por minuto. T10 novo = 400 pts, T9 = 250 pts, T8 = 150 pts.</p></section>
-            <section><h3>Vikings</h3><p>Mantenha os 3 melhores herois em casa, na torre de guarda, mas sem tropas na cidade. Reforce aliados expostos e proteja o HQ nas waves 10 e 20.</p></section>
+            <section><h3>Vikings</h3><p>Mantenha os 3 melhores heróis em casa, mas sem tropas na cidade. Reforce aliados expostos e proteja o HQ nas waves 10 e 20.</p></section>
           </div>
 
-          <h2>Formacoes recomendadas</h2>
+          <h2 style="margin-top: 30px;">Formações recomendadas</h2>
           <table>
-            <thead><tr><th>Situacao</th><th>Infantaria</th><th>Cavalaria</th><th>Arqueiros</th></tr></thead>
+            <thead><tr><th>Situação</th><th>Infantaria</th><th>Cavalaria</th><th>Arqueiros</th></tr></thead>
             <tbody>
               <tr><td>Bear Trap</td><td>10%</td><td>10%</td><td>80%</td></tr>
               <tr><td>Alliance Championship</td><td>50%</td><td>20%</td><td>30%</td></tr>
@@ -265,16 +292,13 @@
               <tr><td>Defesa/Garrison</td><td>60%</td><td>20%</td><td>20%</td></tr>
             </tbody>
           </table>
-        </article>
 
-        <article class="guide-article" data-section="equipment">
-          <p class="eyebrow">Herois</p>
-          <h2>Equipamentos de herois</h2>
+          <h2 style="margin-top: 30px;">Equipamentos de heróis</h2>
           <div class="two-columns">
-            <section><h3>Infantaria</h3><p>Priorize peito e luvas para vida. Capacete 30, peito 100, luvas 100, botas 30.</p></section>
-            <section><h3>Cavalaria e arqueiros</h3><p>Priorize letalidade. Capacete 100, peito 30, luvas 30, botas 100.</p></section>
+            <section><h3>🛡️ Infantaria</h3><p>Priorize peito e luvas para vida. Capacete 30, peito 100, luvas 100, botas 30.</p></section>
+            <section><h3>🏹 Cavalaria e Arqueiros</h3><p>Priorize letalidade. Capacete 100, peito 30, luvas 30, botas 100.</p></section>
           </div>
-          <p class="note">A mesma logica pode ser aplicada aos martelos.</p>
+          <p class="note">A mesma lógica deve ser aplicada aos upgrades com martelos.</p>
         </article>
       </div>
 
@@ -292,7 +316,7 @@
           </div>
         </article>
 
-        <article class="guide-article" data-section="strategy">
+        <article class="guide-article" data-section="strategy" style="display: none;">
           <p class="eyebrow">戦略</p>
           <h2>偵察レポートとカウンター兵種</h2>
           <p>盲目的に攻撃しません。ラリー前に偵察レポートを確認し、正しいカウンター兵種を送ります。</p>
@@ -315,7 +339,7 @@
           <div class="message-block bear-setup"><h3>Bear Hunt 公式セットアップ</h3><p><strong>ラリーリーダー:</strong> 最強の戦闘英雄3人を使います。</p><p><strong>参加者:</strong> 1人目の英雄が重要なサポート枠です。以下の英雄を1人目にしてください。</p><ol><li>Chenko + 強い英雄 + 強い英雄。</li><li>Amadeus + 強い英雄 + 強い英雄。</li><li>Yeonwoo + 強い英雄 + 強い英雄。</li><li>Amane + 強い英雄 + 強い英雄。</li><li>Hilde + 強い英雄 + 強い英雄。</li><li><strong>1人目に使える英雄がいない場合は、兵士のみを送ってください。</strong></li></ol></div>
         </article>
 
-        <article class="guide-article" data-section="events">
+        <article class="guide-article" data-section="events" style="display: none;">
           <p class="eyebrow">変動コンテンツ</p>
           <h2>イベントと準備ガイド</h2>
           <p>これらの内容は王国戦略、イベント時間、リーダーの指示で変わる場合があります。競争イベント前に確認してください。</p>
@@ -337,11 +361,8 @@
               <tr><td>Defense/Garrison</td><td>60%</td><td>20%</td><td>20%</td></tr>
             </tbody>
           </table>
-        </article>
 
-        <article class="guide-article" data-section="equipment">
-          <p class="eyebrow">英雄</p>
-          <h2>英雄装備メモ</h2>
+          <h2 style="margin-top: 30px;">英雄装備メモ</h2>
           <div class="two-columns">
             <section><h3>歩兵</h3><p>HPのために胸と手袋を優先。兜30、胸100、手袋100、靴30。</p></section>
             <section><h3>騎兵と弓兵</h3><p>致死率を優先。兜100、胸30、手袋30、靴100。</p></section>

@@ -5,7 +5,10 @@ const languageButtons = Array.from(document.querySelectorAll("[data-lang]"));
 const translatableNodes = Array.from(document.querySelectorAll("[data-i18n]"));
 const placeholderNodes = Array.from(document.querySelectorAll("[data-i18n-placeholder]"));
 const languagePanels = Array.from(document.querySelectorAll("[data-lang-panel]"));
-const sectionNames = ["rules", "strategy", "events", "equipment"];
+
+// Nova lógica de abas para o guias.html
+const contentTabs = Array.from(document.querySelectorAll("[data-tab]"));
+const contentArticles = Array.from(document.querySelectorAll(".guide-article"));
 
 let activeFilter = "todos";
 let activeLanguage = localStorage.getItem("kingshotLanguage") || "en";
@@ -16,26 +19,22 @@ const translations = {
     navGuides: "Guides",
     navPriorities: "Priorities",
     navEvents: "Events",
-    heroEyebrow: "Servidor 1803",
+    heroEyebrow: "Server 1803",
     heroTitle: "JPC",
     heroBody: "One place to gather strategy, quick answers, growth paths and notes that usually get lost in chats, screenshots and scattered messages.",
     heroCtaGuides: "View guides",
     searchLabel: "Search",
     searchPlaceholder: "Ex.: heroes, troops, event...",
     filterAll: "All",
-    filterStarter: "Starter",
     filterGrowth: "Growth",
     filterCombat: "Combat",
     filterEvents: "Events",
     libraryEyebrow: "Library",
     libraryTitle: "Main guides",
     guideHeroBody: "Original content is kept in English, with Portuguese and Japanese versions available from the language selector.",
-    tagStarter: "Starter",
     tagGrowth: "Growth",
     tagCombat: "Combat",
     tagEvents: "Events",
-    cardFirstTitle: "First 7 days",
-    cardFirstBody: "What to prioritize early so construction, troops and gathering keep moving.",
     cardGrowthTitle: "Growth planning",
     cardGrowthBody: "How to save speedups, items and resources for days that actually score.",
     cardCombatTitle: "Heroes and rallies",
@@ -78,84 +77,76 @@ const translations = {
     navEvents: "Eventos",
     heroEyebrow: "Servidor 1803",
     heroTitle: "JPC",
-    heroBody: "Um lugar para reunir estrategias, respostas rapidas, rotas de evolucao e materiais que hoje ficam perdidos em chats, prints e anotacoes soltas.",
+    heroBody: "Um lugar para reunir estratégias, respostas rápidas, rotas de evolução e materiais que hoje ficam perdidos em chats, prints e anotações soltas.",
     heroCtaGuides: "Ver guias",
     searchLabel: "Buscar",
-    searchPlaceholder: "Ex.: herois, tropas, evento...",
+    searchPlaceholder: "Ex.: heróis, tropas, evento...",
     filterAll: "Todos",
-    filterStarter: "Iniciante",
     filterGrowth: "Crescimento",
     filterCombat: "Combate",
     filterEvents: "Eventos",
     libraryEyebrow: "Biblioteca",
     libraryTitle: "Guias principais",
-    guideHeroBody: "O conteudo original fica em ingles, com versoes em portugues e japones disponiveis no seletor de idioma.",
-    tagStarter: "Iniciante",
+    guideHeroBody: "O conteúdo original fica em inglês, com versões em português e japonês disponíveis no seletor de idioma.",
     tagGrowth: "Crescimento",
     tagCombat: "Combate",
     tagEvents: "Eventos",
-    cardFirstTitle: "Primeiros 7 dias",
-    cardFirstBody: "O que priorizar no comeco para manter construcao, tropas e coleta andando.",
     cardGrowthTitle: "Planejamento de crescimento",
     cardGrowthBody: "Como guardar aceleradores, itens e recursos para os dias que pontuam.",
-    cardCombatTitle: "Herois e rallies",
-    cardCombatBody: "Quais herois ajudam a alianca e quais devem ficar fora dos rallies.",
-    cardEventsTitle: "Preparacao de eventos",
-    cardEventsBody: "Checklists de recursos, aceleradores, metas da alianca e recompensas.",
+    cardCombatTitle: "Heróis e rallies",
+    cardCombatBody: "Quais heróis ajudam a aliança e quais devem ficar fora dos rallies.",
+    cardEventsTitle: "Preparação de eventos",
+    cardEventsBody: "Checklists de recursos, aceleradores, metas da aliança e recompensas.",
     openGuide: "Abrir guia",
-    routeEyebrow: "Rota rapida",
+    routeEyebrow: "Rota rápida",
     routeTitle: "Prioridades por fase",
-    routeBody: "Use esta pagina como painel vivo: cada bloco pode virar um tutorial completo, com imagens, tabelas e videos depois.",
-    phaseStartTitle: "Inicio",
-    phaseStartBody: "Foque base, coleta, tarefas diarias e evite gastar aceleradores por impulso.",
+    routeBody: "Use esta página como painel vivo: cada bloco pode virar um tutorial completo, com imagens, tabelas e vídeos depois.",
+    phaseStartTitle: "Início",
+    phaseStartBody: "Foque base, coleta, tarefas diárias e evite gastar aceleradores por impulso.",
     phaseMidTitle: "Meio de jogo",
-    phaseMidBody: "Ajuste herois, fortaleça pesquisa e escolha eventos para competir de verdade.",
+    phaseMidBody: "Ajuste heróis, fortaleça pesquisa e escolha eventos para competir de verdade.",
     phaseWarTitle: "Guerra",
-    phaseWarBody: "Organize horarios, alvos, reforcos, cura e comunicacao da alianca.",
+    phaseWarBody: "Organize horários, alvos, reforços, cura e comunicação da aliança.",
     organizedEyebrow: "Do chat para o site",
-    organizedTitle: "Areas de conteudo separadas",
-    areaRules: "Regras fixas da alianca",
-    areaStrategy: "Guias de estrategia e combate",
+    organizedTitle: "Áreas de conteúdo separadas",
+    areaRules: "Regras fixas da aliança",
+    areaStrategy: "Guias de estratégia e combate",
     areaEvents: "Guias e checklists de eventos",
-    areaEquipment: "Notas de equipamentos de herois",
+    areaEquipment: "Notas de equipamentos de heróis",
     planningEyebrow: "Planejamento",
     planningTitle: "Quadro de eventos",
     boardPrepare: "Preparar",
     boardSpeedupsTitle: "Guardar aceleradores",
-    boardSpeedupsBody: "Use nos dias de evento em que a pontuacao compensa o gasto.",
+    boardSpeedupsBody: "Use nos dias de evento em que a pontuação compensa o gasto.",
     boardCheck: "Checar",
-    boardAllianceTitle: "Metas da alianca",
-    boardAllianceBody: "Alinhe horarios e prioridades antes de atacar objetivos grandes.",
+    boardAllianceTitle: "Metas da aliança",
+    boardAllianceBody: "Alinhe horários e prioridades antes de atacar objetivos grandes.",
     boardRecord: "Registrar",
     boardResultsTitle: "Resultados",
-    boardResultsBody: "Anote o que funcionou para melhorar o proximo ciclo.",
-    footerText: "Projeto de fas para organizar conteudo de Kingshot. Troque este texto por creditos, links da sua comunidade e aviso de marca quando publicar."
+    boardResultsBody: "Anote o que funcionou para melhorar o próximo ciclo.",
+    footerText: "Projeto de fãs para organizar conteúdo de Kingshot."
   },
   ja: {
     brand: "JPC KingShot",
     navGuides: "ガイド",
     navPriorities: "優先度",
     navEvents: "イベント",
-    heroEyebrow: "Servidor 1803",
+    heroEyebrow: "Server 1803",
     heroTitle: "JPC",
     heroBody: "チャット、スクリーンショット、メモに散らばりがちな戦略、回答、育成ルートを一か所にまとめます。",
     heroCtaGuides: "ガイドを見る",
     searchLabel: "検索",
     searchPlaceholder: "例: 英雄、部隊、イベント...",
     filterAll: "すべて",
-    filterStarter: "初心者",
     filterGrowth: "育成",
     filterCombat: "戦闘",
     filterEvents: "イベント",
     libraryEyebrow: "ライブラリ",
     libraryTitle: "主要ガイド",
     guideHeroBody: "元の内容は英語で管理し、言語セレクターからポルトガル語と日本語版を表示できます。",
-    tagStarter: "初心者",
     tagGrowth: "育成",
     tagCombat: "戦闘",
     tagEvents: "イベント",
-    cardFirstTitle: "最初の7日間",
-    cardFirstBody: "建設、兵士、採集を止めないために序盤で優先すること。",
     cardGrowthTitle: "育成計画",
     cardGrowthBody: "加速、アイテム、資源を得点日に使うための準備。",
     cardCombatTitle: "英雄とラリー",
@@ -189,22 +180,16 @@ const translations = {
     boardRecord: "記録",
     boardResultsTitle: "結果",
     boardResultsBody: "うまくいったことを記録し、次のサイクルを改善します。",
-    footerText: "Kingshotコンテンツを整理するファンプロジェクトです。公開前にクレジット、コミュニティリンク、ブランド表記を入れてください。"
+    footerText: "Kingshotコンテンツを整理するファンプロジェクトです。"
   }
 };
 
 function normalize(value) {
-  return value
-    .toLowerCase()
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "");
+  return value.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
 }
 
 function updateGuides() {
-  if (!searchInput || guideCards.length === 0) {
-    return;
-  }
-
+  if (!searchInput || guideCards.length === 0) return;
   const query = normalize(searchInput.value.trim());
 
   guideCards.forEach((card) => {
@@ -212,7 +197,6 @@ function updateGuides() {
     const text = normalize(`${card.textContent} ${card.dataset.keywords || ""}`);
     const matchesFilter = activeFilter === "todos" || category === activeFilter;
     const matchesSearch = !query || text.includes(query);
-
     card.classList.toggle("hidden", !(matchesFilter && matchesSearch));
   });
 }
@@ -227,9 +211,7 @@ if (filterButtons.length > 0) {
   });
 }
 
-if (searchInput) {
-  searchInput.addEventListener("input", updateGuides);
-}
+if (searchInput) searchInput.addEventListener("input", updateGuides);
 
 function applyLanguage(language) {
   activeLanguage = translations[language] ? language : "en";
@@ -238,16 +220,12 @@ function applyLanguage(language) {
 
   translatableNodes.forEach((node) => {
     const key = node.dataset.i18n;
-    if (translations[activeLanguage][key]) {
-      node.textContent = translations[activeLanguage][key];
-    }
+    if (translations[activeLanguage][key]) node.textContent = translations[activeLanguage][key];
   });
 
   placeholderNodes.forEach((node) => {
     const key = node.dataset.i18nPlaceholder;
-    if (translations[activeLanguage][key]) {
-      node.placeholder = translations[activeLanguage][key];
-    }
+    if (translations[activeLanguage][key]) node.placeholder = translations[activeLanguage][key];
   });
 
   languageButtons.forEach((button) => {
@@ -257,28 +235,31 @@ function applyLanguage(language) {
   languagePanels.forEach((panel) => {
     panel.classList.toggle("active", panel.dataset.langPanel === activeLanguage);
   });
-
-  scrollToActiveLanguageSection();
 }
 
 languageButtons.forEach((button) => {
   button.addEventListener("click", () => applyLanguage(button.dataset.lang));
 });
 
-applyLanguage(activeLanguage);
-
-window.addEventListener("hashchange", scrollToActiveLanguageSection);
-
-function scrollToActiveLanguageSection() {
-  const section = window.location.hash.replace("#", "");
-  if (!sectionNames.includes(section)) {
-    return;
-  }
-
-  window.requestAnimationFrame(() => {
-    const target = document.querySelector(
-      `[data-lang-panel="${activeLanguage}"] [data-section="${section}"]`
-    );
-    target?.scrollIntoView({ block: "start" });
+// Lógica para navegação das abas dentro da página de guias
+if (contentTabs.length > 0) {
+  contentTabs.forEach(tab => {
+    tab.addEventListener("click", () => {
+      contentTabs.forEach(t => t.classList.remove("active"));
+      tab.classList.add("active");
+      const targetSection = tab.dataset.tab;
+      
+      contentArticles.forEach(article => {
+        if(article.dataset.section === targetSection) {
+          article.style.display = "block";
+        } else {
+          article.style.display = "none";
+        }
+      });
+    });
   });
+  // Iniciar mostrando apenas a aba de regras
+  contentTabs[0].click();
 }
+
+applyLanguage(activeLanguage);
