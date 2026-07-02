@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kingshot Alliance Hub - Guides, tutorials and tips</title>
+    <meta
+      name="description"
+      content="Multilingual hub for organizing Kingshot tutorials, alliance rules, guides and strategy notes."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Kingshot Brasil">
+        <span class="brand-mark">K</span>
+        <span data-i18n="brand">Kingshot Alliance Hub</span>
+      </a>
+      <nav aria-label="Navegacao principal">
+        <a href="#guias" data-i18n="navGuides">Guides</a>
+        <a href="#prioridades" data-i18n="navPriorities">Priorities</a>
+        <a href="#eventos" data-i18n="navEvents">Events</a>
+        <a href="#contribuir" data-i18n="navContribute">Contribute</a>
+      </nav>
+      <div class="language-switcher" aria-label="Language">
+        <button type="button" data-lang="en" class="active">EN</button>
+        <button type="button" data-lang="pt">PT</button>
+        <button type="button" data-lang="ja">日本語</button>
+      </div>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="heroEyebrow">Organized tutorials for an international alliance</p>
+          <h1 id="hero-title" data-i18n="heroTitle">Kingshot Alliance Hub</h1>
+          <p>
+            <span data-i18n="heroBody">One place to gather strategy, quick answers, growth paths and notes that usually get lost in chats, screenshots and scattered messages.</span>
+          </p>
+          <div class="hero-actions">
+            <a class="button primary" href="#guias" data-i18n="heroCtaGuides">View guides</a>
+            <a class="button secondary" href="#contribuir" data-i18n="heroCtaContribute">Send tutorial</a>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img
+            src="assets/kingshot-strategy-map.svg"
+            alt="Stylized strategy map with city, troops and attack routes"
+          />
+        </figure>
+      </section>
+
+      <section class="toolbar" aria-label="Ferramentas de busca">
+        <label class="search">
+          <span data-i18n="searchLabel">Search</span>
+          <input id="guideSearch" type="search" placeholder="Ex.: heroes, troops, event..." data-i18n-placeholder="searchPlaceholder" />
+        </label>
+        <div class="filters" aria-label="Filtros de categoria">
+          <button class="filter active" type="button" data-filter="todos" data-i18n="filterAll">All</button>
+          <button class="filter" type="button" data-filter="iniciante" data-i18n="filterStarter">Starter</button>
+          <button class="filter" type="button" data-filter="crescimento" data-i18n="filterGrowth">Growth</button>
+          <button class="filter" type="button" data-filter="combate" data-i18n="filterCombat">Combat</button>
+          <button class="filter" type="button" data-filter="eventos" data-i18n="filterEvents">Events</button>
+        </div>
+      </section>
+
+      <section class="section" id="guias" aria-labelledby="guides-title">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="libraryEyebrow">Library</p>
+          <h2 id="guides-title" data-i18n="libraryTitle">Main guides</h2>
+        </div>
+
+        <div class="guide-grid" id="guideGrid">
+          <article class="guide-card" data-category="iniciante" data-keywords="inicio novato base recursos">
+            <span class="tag" data-i18n="tagStarter">Starter</span>
+            <h3 data-i18n="cardFirstTitle">First 7 days</h3>
+            <p data-i18n="cardFirstBody">What to prioritize early so construction, troops and gathering keep moving.</p>
+            <a href="guias.html#strategy" data-i18n="openGuide">Open guide</a>
+          </article>
+
+          <article class="guide-card" data-category="crescimento" data-keywords="construcao pesquisa economia recursos">
+            <span class="tag" data-i18n="tagGrowth">Growth</span>
+            <h3 data-i18n="cardGrowthTitle">Growth planning</h3>
+            <p data-i18n="cardGrowthBody">How to save speedups, items and resources for days that actually score.</p>
+            <a href="guias.html#events" data-i18n="openGuide">Open guide</a>
+          </article>
+
+          <article class="guide-card" data-category="combate" data-keywords="herois tropa marcha ataque defesa">
+            <span class="tag" data-i18n="tagCombat">Combat</span>
+            <h3 data-i18n="cardCombatTitle">Heroes and rallies</h3>
+            <p data-i18n="cardCombatBody">Which heroes help the alliance and which ones should stay out of rallies.</p>
+            <a href="guias.html#strategy" data-i18n="openGuide">Open guide</a>
+          </article>
+
+          <article class="guide-card" data-category="eventos" data-keywords="evento recompensa calendario preparacao">
+            <span class="tag" data-i18n="tagEvents">Events</span>
+            <h3 data-i18n="cardEventsTitle">Event preparation</h3>
+            <p data-i18n="cardEventsBody">Checklists for resources, speedups, alliance goals and rewards.</p>
+            <a href="guias.html#events" data-i18n="openGuide">Open guide</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="section split" id="prioridades" aria-labelledby="priorities-title">
+        <div>
+          <p class="eyebrow" data-i18n="routeEyebrow">Fast route</p>
+          <h2 id="priorities-title" data-i18n="routeTitle">Priorities by phase</h2>
+          <p>
+            <span data-i18n="routeBody">Use this page as a living board: each block can later become a full tutorial with images, tables and videos.</span>
+          </p>
+        </div>
+        <ol class="timeline">
+          <li>
+            <strong data-i18n="phaseStartTitle">Start</strong>
+            <span data-i18n="phaseStartBody">Focus on base, gathering, daily tasks and avoiding impulsive speedup spending.</span>
+          </li>
+          <li>
+            <strong data-i18n="phaseMidTitle">Mid game</strong>
+            <span data-i18n="phaseMidBody">Tune heroes, strengthen research and choose events where you will compete seriously.</span>
+          </li>
+          <li>
+            <strong data-i18n="phaseWarTitle">War</strong>
+            <span data-i18n="phaseWarBody">Organize schedules, targets, reinforcements, healing and alliance communication.</span>
+          </li>
+        </ol>
+      </section>
+
+      <section class="section" aria-labelledby="ready-title">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="organizedEyebrow">From chat to site</p>
+          <h2 id="ready-title" data-i18n="organizedTitle">Separated content areas</h2>
+        </div>
+        <div class="content-list">
+          <a href="guias.html#rules" data-i18n="areaRules">Fixed alliance rules</a>
+          <a href="guias.html#strategy" data-i18n="areaStrategy">Strategy and combat guides</a>
+          <a href="guias.html#events" data-i18n="areaEvents">Event guides and checklists</a>
+          <a href="guias.html#equipment" data-i18n="areaEquipment">Hero equipment notes</a>
+        </div>
+      </section>
+
+      <section class="section" id="eventos" aria-labelledby="events-title">
+        <div class="section-heading">
+          <p class="eyebrow" data-i18n="planningEyebrow">Planning</p>
+          <h2 id="events-title" data-i18n="planningTitle">Event board</h2>
+        </div>
+        <div class="event-board">
+          <article>
+            <span data-i18n="boardPrepare">Prepare</span>
+            <h3 data-i18n="boardSpeedupsTitle">Save speedups</h3>
+            <p data-i18n="boardSpeedupsBody">Use them on event days where the score is worth the cost.</p>
+          </article>
+          <article>
+            <span data-i18n="boardCheck">Check</span>
+            <h3 data-i18n="boardAllianceTitle">Alliance goals</h3>
+            <p data-i18n="boardAllianceBody">Align schedules and priorities before attacking major objectives.</p>
+          </article>
+          <article>
+            <span data-i18n="boardRecord">Record</span>
+            <h3 data-i18n="boardResultsTitle">Results</h3>
+            <p data-i18n="boardResultsBody">Note what worked so the next cycle gets better.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section contribute" id="contribuir" aria-labelledby="contribute-title">
+        <div>
+          <p class="eyebrow" data-i18n="communityEyebrow">Community</p>
+          <h2 id="contribute-title" data-i18n="communityTitle">Have a tutorial?</h2>
+          <p>
+            <span data-i18n="communityBody">The goal is to turn scattered knowledge into pages that are easy to find. Start with a title, category, goal and main steps.</span>
+          </p>
+        </div>
+        <a class="button primary" href="mailto:seu-email@exemplo.com?subject=Tutorial%20Kingshot">
+          <span data-i18n="emailButton">Send by email</span>
+        </a>
+      </section>
+    </main>
+
+    <footer>
+      <p>
+        <span data-i18n="footerText">Fan project to organize Kingshot content. Replace this text with credits, community links and a brand notice before publishing.</span>
+      </p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

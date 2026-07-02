@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Guides - Kingshot Alliance Hub</title>
+    <meta
+      name="description"
+      content="Multilingual Kingshot guides: alliance rules, scout reading, rallies, Bear Hunt, KVK, Vikings, formations and equipment."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Kingshot Alliance Hub">
+        <span class="brand-mark">K</span>
+        <span data-i18n="brand">Kingshot Alliance Hub</span>
+      </a>
+      <nav aria-label="Main navigation">
+        <a href="index.html#guias" data-i18n="navGuides">Guides</a>
+        <a href="#rules" data-i18n="areaRules">Fixed alliance rules</a>
+        <a href="#strategy" data-i18n="areaStrategy">Strategy and combat guides</a>
+        <a href="#events" data-i18n="areaEvents">Event guides and checklists</a>
+      </nav>
+      <div class="language-switcher" aria-label="Language">
+        <button type="button" data-lang="en" class="active">EN</button>
+        <button type="button" data-lang="pt">PT</button>
+        <button type="button" data-lang="ja">日本語</button>
+      </div>
+    </header>
+
+    <main>
+      <section class="guide-hero">
+        <p class="eyebrow" data-i18n="libraryEyebrow">Library</p>
+        <h1 data-i18n="libraryTitle">Main guides</h1>
+        <p data-i18n="guideHeroBody">
+          Original content is kept in English, with Portuguese and Japanese versions available from the language selector.
+        </p>
+      </section>
+
+      <section class="article-index" aria-label="Guide index">
+        <a href="#rules" data-i18n="areaRules">Fixed alliance rules</a>
+        <a href="#strategy" data-i18n="areaStrategy">Strategy and combat guides</a>
+        <a href="#events" data-i18n="areaEvents">Event guides and checklists</a>
+        <a href="#equipment" data-i18n="areaEquipment">Hero equipment notes</a>
+      </section>
+
+      <div class="lang-panel active" data-lang-panel="en">
+        <article class="guide-article" id="rules">
+          <p class="eyebrow">Fixed content</p>
+          <h2>Alliance rules and NAP</h2>
+          <div class="rule-list">
+            <section>
+              <h3>Hierarchy and promotion</h3>
+              <p>New members start as R2. R3 promotion depends on power growth and event participation. R4 is appointed by R5 based on trust and contribution.</p>
+            </section>
+            <section>
+              <h3>Activity</h3>
+              <p>R4 offline for 1 day is demoted to R3. R2/R3 offline for 2 days is demoted to R1. R1 offline for 1 week can be removed. Tell leadership before being away to avoid penalties.</p>
+            </section>
+            <section>
+              <h3>Mandatory teleport</h3>
+              <p>Move your city near the Plain HQ. 3 days without moving means demotion to R1. 1 week without moving means removal.</p>
+            </section>
+            <section>
+              <h3>Kingdom NAP</h3>
+              <p>Do not attack NAP castles, flags or gathering tiles. Allowed targets include Arsenal, Border Outpost, Training Camp, Castle Battle and allianceless players.</p>
+            </section>
+          </div>
+        </article>
+
+        <article class="guide-article" id="strategy">
+          <p class="eyebrow">Strategy</p>
+          <h2>Scout reading and counter troops</h2>
+          <p>Do not attack blindly. Before the rally, check the scout report and send the correct counter troops.</p>
+          <div class="counter-grid">
+            <div><span>Enemy has more archers</span><strong>Send cavalry</strong></div>
+            <div><span>Enemy has more infantry</span><strong>Send archers</strong></div>
+            <div><span>Enemy has more cavalry</span><strong>Send infantry</strong></div>
+          </div>
+          <p class="note">Watch chat commands before joining the rally so your troop setup matches the call.</p>
+
+          <h2>Rallies and Bear Hunt heroes</h2>
+          <div class="two-columns">
+            <section>
+              <h3>Attack mode</h3>
+              <ul>
+                <li>Chenko: lethality bonus.</li>
+                <li>Yeonwoo: lethality bonus.</li>
+                <li>Amane: attack bonus.</li>
+                <li>Marlin or Zoe: high damage or damage over time.</li>
+              </ul>
+            </section>
+            <section>
+              <h3>Defense mode</h3>
+              <ul>
+                <li>Hilde: attack and defense.</li>
+                <li>Saul: defense and HP.</li>
+                <li>Fahd: reduces enemy damage.</li>
+                <li>Helga or Jabel: chance to cut incoming damage.</li>
+                <li>Howard or Quinn: constant damage reduction.</li>
+              </ul>
+            </section>
+          </div>
+          <div class="warning-box">
+            <h3>Forbidden rally heroes</h3>
+            <p>Do not send Forrest, Olive, Seth, Edwin or Diana in the first slots. They are economy or utility heroes and can steal a bonus slot from a stronger combat hero. If you do not have the right heroes, send troops only.</p>
+          </div>
+          <p>Rally leaders use their top 3 heroes. Joiners share only 4 bonus slots, and the game prioritizes skill level. A wrong high-level hero can kick out a teammate's combat buff.</p>
+        </article>
+
+        <article class="guide-article" id="events">
+          <p class="eyebrow">Variable content</p>
+          <h2>Event and preparation guides</h2>
+          <p>These guides can change with kingdom strategy, event timing and leadership calls. Review them before competitive events.</p>
+          <div class="score-grid">
+            <section><h3>KVK build and tech</h3><p>1 minute speedup = 100 pts. 1 True Gold = 50,000 pts. Save big tech finishes for the right day.</p></section>
+            <section><h3>KVK heroes</h3><p>1 Mithril = 150,000 pts. Gold Shard SSR = 10,000 pts. Exclusive Widget = 5,000 pts. Skill Books give 0 pts.</p></section>
+            <section><h3>Troops</h3><p>Promoting T9 to T10 gives strong points per minute. Fresh T10 = 400 pts, T9 = 250 pts, T8 = 150 pts.</p></section>
+            <section><h3>Vikings</h3><p>Keep your 3 best heroes home in the guard tower, but no troops in city. Reinforce exposed allies and protect HQ on waves 10 and 20.</p></section>
+          </div>
+
+          <h2>Recommended formations</h2>
+          <table>
+            <thead><tr><th>Situation</th><th>Infantry</th><th>Cavalry</th><th>Archers</th></tr></thead>
+            <tbody>
+              <tr><td>Bear Trap</td><td>10%</td><td>10%</td><td>80%</td></tr>
+              <tr><td>Alliance Championship</td><td>50%</td><td>20%</td><td>30%</td></tr>
+              <tr><td>Swordland Showdown</td><td>50%</td><td>20%</td><td>30%</td></tr>
+              <tr><td>PvP</td><td>50%</td><td>20%</td><td>30%</td></tr>
+              <tr><td>Defense/Garrison</td><td>60%</td><td>20%</td><td>20%</td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="guide-article" id="equipment">
+          <p class="eyebrow">Heroes</p>
+          <h2>Hero equipment notes</h2>
+          <div class="two-columns">
+            <section><h3>Infantry</h3><p>Prioritize chest and gloves for HP. Helmet 30, chest 100, gloves 100, boots 30.</p></section>
+            <section><h3>Cavalry and archers</h3><p>Prioritize lethality. Helmet 100, chest 30, gloves 30, boots 100.</p></section>
+          </div>
+          <p class="note">The same logic can be applied to hammers.</p>
+        </article>
+      </div>
+
+      <div class="lang-panel" data-lang-panel="pt">
+        <article class="guide-article">
+          <p class="eyebrow">Conteudo fixo</p>
+          <h2>Regras da alianca e NAP</h2>
+          <div class="rule-list">
+            <section><h3>Hierarquia e promocao</h3><p>Novos membros entram como R2. R3 depende de crescimento de poder e participacao em eventos. R4 e definido pelo R5 com base em confianca e contribuicao.</p></section>
+            <section><h3>Atividade</h3><p>R4 com 1 dia offline cai para R3. R2/R3 com 2 dias offline cai para R1. R1 com 1 semana offline pode ser removido. Avise a lideranca antes de se ausentar para evitar penalidade.</p></section>
+            <section><h3>Teleporte obrigatorio</h3><p>Mova a cidade para perto do Plain HQ. 3 dias sem mover gera rebaixamento para R1. 1 semana sem mover gera remocao.</p></section>
+            <section><h3>NAP do reino</h3><p>Nao ataque castelos, bandeiras ou tiles de coleta de aliancas NAP. Alvos permitidos incluem Arsenal, Border Outpost, Training Camp, Castle Battle e jogadores sem alianca.</p></section>
+          </div>
+        </article>
+
+        <article class="guide-article">
+          <p class="eyebrow">Estrategia</p>
+          <h2>Leitura do batedor e contra-tropas</h2>
+          <p>Nao ataque as cegas. Antes do rally, veja o relatorio do batedor e envie a tropa correta de contra-ataque.</p>
+          <div class="counter-grid">
+            <div><span>Inimigo com mais arqueiros</span><strong>Enviar cavalaria</strong></div>
+            <div><span>Inimigo com mais infantaria</span><strong>Enviar arqueiros</strong></div>
+            <div><span>Inimigo com mais cavalaria</span><strong>Enviar infantaria</strong></div>
+          </div>
+          <p class="note">Fique atento aos comandos no chat antes de entrar no rally.</p>
+
+          <h2>Herois para rallies e Bear Hunt</h2>
+          <div class="two-columns">
+            <section><h3>Modo ataque</h3><ul><li>Chenko: bonus de letalidade.</li><li>Yeonwoo: bonus de letalidade.</li><li>Amane: bonus de ataque.</li><li>Marlin ou Zoe: dano alto ou dano continuo.</li></ul></section>
+            <section><h3>Modo defesa</h3><ul><li>Hilde: ataque e defesa.</li><li>Saul: defesa e HP.</li><li>Fahd: reduz dano inimigo.</li><li>Helga ou Jabel: chance de cortar dano recebido.</li><li>Howard ou Quinn: reducao constante de dano.</li></ul></section>
+          </div>
+          <div class="warning-box"><h3>Herois proibidos em rally</h3><p>Evite Forrest, Olive, Seth, Edwin e Diana nos primeiros slots. Eles sao de economia ou utilidade e podem roubar um slot de bonus de um heroi de combate melhor. Se nao tiver heroi certo, mande apenas tropas.</p></div>
+          <p>O lider usa os 3 melhores herois. Participantes dividem apenas 4 slots de bonus, e o jogo prioriza nivel de habilidade. Um heroi errado em nivel alto pode tirar o bonus de combate de um aliado.</p>
+        </article>
+
+        <article class="guide-article">
+          <p class="eyebrow">Conteudo variavel</p>
+          <h2>Guias de eventos e preparacao</h2>
+          <p>Esses guias podem mudar conforme estrategia do reino, horario de evento e chamadas da lideranca. Revise antes de eventos competitivos.</p>
+          <div class="score-grid">
+            <section><h3>KVK build e tech</h3><p>1 minuto de speedup = 100 pts. 1 True Gold = 50.000 pts. Guarde pesquisas grandes para o dia certo.</p></section>
+            <section><h3>KVK herois</h3><p>1 Mithril = 150.000 pts. Gold Shard SSR = 10.000 pts. Exclusive Widget = 5.000 pts. Skill Books dao 0 pts.</p></section>
+            <section><h3>Tropas</h3><p>Promover T9 para T10 rende bons pontos por minuto. T10 novo = 400 pts, T9 = 250 pts, T8 = 150 pts.</p></section>
+            <section><h3>Vikings</h3><p>Mantenha os 3 melhores herois em casa, na torre de guarda, mas sem tropas na cidade. Reforce aliados expostos e proteja o HQ nas waves 10 e 20.</p></section>
+          </div>
+
+          <h2>Formacoes recomendadas</h2>
+          <table>
+            <thead><tr><th>Situacao</th><th>Infantaria</th><th>Cavalaria</th><th>Arqueiros</th></tr></thead>
+            <tbody>
+              <tr><td>Bear Trap</td><td>10%</td><td>10%</td><td>80%</td></tr>
+              <tr><td>Alliance Championship</td><td>50%</td><td>20%</td><td>30%</td></tr>
+              <tr><td>Swordland Showdown</td><td>50%</td><td>20%</td><td>30%</td></tr>
+              <tr><td>PvP</td><td>50%</td><td>20%</td><td>30%</td></tr>
+              <tr><td>Defesa/Garrison</td><td>60%</td><td>20%</td><td>20%</td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="guide-article">
+          <p class="eyebrow">Herois</p>
+          <h2>Equipamentos de herois</h2>
+          <div class="two-columns">
+            <section><h3>Infantaria</h3><p>Priorize peito e luvas para vida. Capacete 30, peito 100, luvas 100, botas 30.</p></section>
+            <section><h3>Cavalaria e arqueiros</h3><p>Priorize letalidade. Capacete 100, peito 30, luvas 30, botas 100.</p></section>
+          </div>
+          <p class="note">A mesma logica pode ser aplicada aos martelos.</p>
+        </article>
+      </div>
+
+      <div class="lang-panel" data-lang-panel="ja">
+        <article class="guide-article">
+          <p class="eyebrow">固定コンテンツ</p>
+          <h2>同盟ルールとNAP</h2>
+          <div class="rule-list">
+            <section><h3>階級と昇格</h3><p>新メンバーはR2から開始。R3は戦力成長とイベント参加で昇格。R4は信頼と貢献を見てR5が任命します。</p></section>
+            <section><h3>活動</h3><p>R4が1日オフラインでR3へ降格。R2/R3が2日オフラインでR1へ降格。R1が1週間オフラインの場合は除名対象です。事前連絡があればペナルティを避けられます。</p></section>
+            <section><h3>必須テレポート</h3><p>都市をPlain HQ付近へ移動してください。3日移動なしでR1へ降格、1週間移動なしで除名対象です。</p></section>
+            <section><h3>王国NAP</h3><p>NAP同盟の城、旗、採集タイルを攻撃しないでください。攻撃可能な対象はArsenal、Border Outpost、Training Camp、Castle Battle、同盟なしプレイヤーです。</p></section>
+          </div>
+        </article>
+
+        <article class="guide-article">
+          <p class="eyebrow">戦略</p>
+          <h2>偵察レポートとカウンター兵種</h2>
+          <p>盲目的に攻撃しません。ラリー前に偵察レポートを確認し、正しいカウンター兵種を送ります。</p>
+          <div class="counter-grid">
+            <div><span>敵に弓兵が多い</span><strong>騎兵を送る</strong></div>
+            <div><span>敵に歩兵が多い</span><strong>弓兵を送る</strong></div>
+            <div><span>敵に騎兵が多い</span><strong>歩兵を送る</strong></div>
+          </div>
+          <p class="note">ラリー参加前にチャットの指示を確認してください。</p>
+
+          <h2>ラリーとBear Huntの英雄</h2>
+          <div class="two-columns">
+            <section><h3>攻撃モード</h3><ul><li>Chenko: 致死率ボーナス。</li><li>Yeonwoo: 致死率ボーナス。</li><li>Amane: 攻撃ボーナス。</li><li>Marlin または Zoe: 高ダメージまたは継続ダメージ。</li></ul></section>
+            <section><h3>防衛モード</h3><ul><li>Hilde: 攻撃と防御。</li><li>Saul: 防御とHP。</li><li>Fahd: 敵ダメージを軽減。</li><li>Helga または Jabel: 被ダメージを減らす可能性。</li><li>Howard または Quinn: 常時ダメージ軽減。</li></ul></section>
+          </div>
+          <div class="warning-box"><h3>ラリー禁止英雄</h3><p>Forrest、Olive、Seth、Edwin、Dianaを最初のスロットに入れないでください。経済・補助英雄のため、強い戦闘英雄のボーナス枠を奪う可能性があります。正しい英雄がいない場合は兵士のみを送ります。</p></div>
+          <p>ラリーリーダーは上位3英雄を使用します。参加者のボーナス枠は4つだけで、ゲームはスキルレベルを優先します。高レベルの間違った英雄が味方の戦闘バフを押し出すことがあります。</p>
+        </article>
+
+        <article class="guide-article">
+          <p class="eyebrow">変動コンテンツ</p>
+          <h2>イベントと準備ガイド</h2>
+          <p>これらの内容は王国戦略、イベント時間、リーダーの指示で変わる場合があります。競争イベント前に確認してください。</p>
+          <div class="score-grid">
+            <section><h3>KVK 建設と研究</h3><p>加速1分 = 100点。True Gold 1個 = 50,000点。大きな研究完了は正しい日に残します。</p></section>
+            <section><h3>KVK 英雄</h3><p>Mithril 1個 = 150,000点。SSR金欠片 = 10,000点。Exclusive Widget = 5,000点。Skill Booksは0点です。</p></section>
+            <section><h3>兵士</h3><p>T9からT10への昇格は時間あたりの得点が強いです。新T10 = 400点、T9 = 250点、T8 = 150点。</p></section>
+            <section><h3>Vikings</h3><p>最強3英雄を自城のガードタワーに置き、兵士は都市に置かない。守りが薄い味方を援軍し、Wave 10と20でHQを守ります。</p></section>
+          </div>
+
+          <h2>おすすめ編成</h2>
+          <table>
+            <thead><tr><th>状況</th><th>歩兵</th><th>騎兵</th><th>弓兵</th></tr></thead>
+            <tbody>
+              <tr><td>Bear Trap</td><td>10%</td><td>10%</td><td>80%</td></tr>
+              <tr><td>Alliance Championship</td><td>50%</td><td>20%</td><td>30%</td></tr>
+              <tr><td>Swordland Showdown</td><td>50%</td><td>20%</td><td>30%</td></tr>
+              <tr><td>PvP</td><td>50%</td><td>20%</td><td>30%</td></tr>
+              <tr><td>Defense/Garrison</td><td>60%</td><td>20%</td><td>20%</td></tr>
+            </tbody>
+          </table>
+        </article>
+
+        <article class="guide-article">
+          <p class="eyebrow">英雄</p>
+          <h2>英雄装備メモ</h2>
+          <div class="two-columns">
+            <section><h3>歩兵</h3><p>HPのために胸と手袋を優先。兜30、胸100、手袋100、靴30。</p></section>
+            <section><h3>騎兵と弓兵</h3><p>致死率を優先。兜100、胸30、手袋30、靴100。</p></section>
+          </div>
+          <p class="note">同じ考え方はハンマーにも使えます。</p>
+        </article>
+      </div>
+    </main>
+
+    <footer>
+      <p data-i18n="footerText">Fan project to organize Kingshot content. Replace this text with credits, community links and a brand notice before publishing.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
