@@ -5,6 +5,7 @@ const languageButtons = Array.from(document.querySelectorAll("[data-lang]"));
 const translatableNodes = Array.from(document.querySelectorAll("[data-i18n]"));
 const placeholderNodes = Array.from(document.querySelectorAll("[data-i18n-placeholder]"));
 const languagePanels = Array.from(document.querySelectorAll("[data-lang-panel]"));
+const sectionNames = ["rules", "strategy", "events", "equipment"];
 
 let activeFilter = "todos";
 let activeLanguage = localStorage.getItem("kingshotLanguage") || "en";
@@ -15,12 +16,10 @@ const translations = {
     navGuides: "Guides",
     navPriorities: "Priorities",
     navEvents: "Events",
-    navContribute: "Contribute",
     heroEyebrow: "Organized tutorials for an international alliance",
     heroTitle: "Kingshot Alliance Hub",
     heroBody: "One place to gather strategy, quick answers, growth paths and notes that usually get lost in chats, screenshots and scattered messages.",
     heroCtaGuides: "View guides",
-    heroCtaContribute: "Send tutorial",
     searchLabel: "Search",
     searchPlaceholder: "Ex.: heroes, troops, event...",
     filterAll: "All",
@@ -70,10 +69,6 @@ const translations = {
     boardRecord: "Record",
     boardResultsTitle: "Results",
     boardResultsBody: "Note what worked so the next cycle gets better.",
-    communityEyebrow: "Community",
-    communityTitle: "Have a tutorial?",
-    communityBody: "The goal is to turn scattered knowledge into pages that are easy to find. Start with a title, category, goal and main steps.",
-    emailButton: "Send by email",
     footerText: "Fan project to organize Kingshot content. Replace this text with credits, community links and a brand notice before publishing."
   },
   pt: {
@@ -81,12 +76,10 @@ const translations = {
     navGuides: "Guias",
     navPriorities: "Prioridades",
     navEvents: "Eventos",
-    navContribute: "Contribuir",
     heroEyebrow: "Tutoriais organizados para uma alianca internacional",
     heroTitle: "Kingshot Brasil",
     heroBody: "Um lugar para reunir estrategias, respostas rapidas, rotas de evolucao e materiais que hoje ficam perdidos em chats, prints e anotacoes soltas.",
     heroCtaGuides: "Ver guias",
-    heroCtaContribute: "Enviar tutorial",
     searchLabel: "Buscar",
     searchPlaceholder: "Ex.: herois, tropas, evento...",
     filterAll: "Todos",
@@ -136,10 +129,6 @@ const translations = {
     boardRecord: "Registrar",
     boardResultsTitle: "Resultados",
     boardResultsBody: "Anote o que funcionou para melhorar o proximo ciclo.",
-    communityEyebrow: "Comunidade",
-    communityTitle: "Tem um tutorial?",
-    communityBody: "A ideia e transformar conhecimento solto em paginas faceis de achar. Comece com um titulo, categoria, objetivo e os passos principais.",
-    emailButton: "Enviar por email",
     footerText: "Projeto de fas para organizar conteudo de Kingshot. Troque este texto por creditos, links da sua comunidade e aviso de marca quando publicar."
   },
   ja: {
@@ -147,12 +136,10 @@ const translations = {
     navGuides: "ガイド",
     navPriorities: "優先度",
     navEvents: "イベント",
-    navContribute: "投稿",
     heroEyebrow: "国際同盟のための整理されたチュートリアル",
     heroTitle: "Kingshot Alliance Hub",
     heroBody: "チャット、スクリーンショット、メモに散らばりがちな戦略、回答、育成ルートを一か所にまとめます。",
     heroCtaGuides: "ガイドを見る",
-    heroCtaContribute: "チュートリアルを送る",
     searchLabel: "検索",
     searchPlaceholder: "例: 英雄、部隊、イベント...",
     filterAll: "すべて",
@@ -202,10 +189,6 @@ const translations = {
     boardRecord: "記録",
     boardResultsTitle: "結果",
     boardResultsBody: "うまくいったことを記録し、次のサイクルを改善します。",
-    communityEyebrow: "コミュニティ",
-    communityTitle: "チュートリアルがありますか？",
-    communityBody: "散らばった知識を探しやすいページに変えることが目的です。タイトル、カテゴリ、目的、主な手順から始めましょう。",
-    emailButton: "メールで送る",
     footerText: "Kingshotコンテンツを整理するファンプロジェクトです。公開前にクレジット、コミュニティリンク、ブランド表記を入れてください。"
   }
 };
@@ -274,6 +257,8 @@ function applyLanguage(language) {
   languagePanels.forEach((panel) => {
     panel.classList.toggle("active", panel.dataset.langPanel === activeLanguage);
   });
+
+  scrollToActiveLanguageSection();
 }
 
 languageButtons.forEach((button) => {
@@ -281,3 +266,19 @@ languageButtons.forEach((button) => {
 });
 
 applyLanguage(activeLanguage);
+
+window.addEventListener("hashchange", scrollToActiveLanguageSection);
+
+function scrollToActiveLanguageSection() {
+  const section = window.location.hash.replace("#", "");
+  if (!sectionNames.includes(section)) {
+    return;
+  }
+
+  window.requestAnimationFrame(() => {
+    const target = document.querySelector(
+      `[data-lang-panel="${activeLanguage}"] [data-section="${section}"]`
+    );
+    target?.scrollIntoView({ block: "start" });
+  });
+}
