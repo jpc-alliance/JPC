@@ -12,12 +12,12 @@ let activeLanguage = localStorage.getItem("kingshotLanguage") || "en";
 
 const translations = {
   en: {
-    brand: "Kingshot Alliance Hub",
+    brand: "JPC KingShot",
     navGuides: "Guides",
     navPriorities: "Priorities",
     navEvents: "Events",
-    heroEyebrow: "Organized tutorials for an international alliance",
-    heroTitle: "Kingshot Alliance Hub",
+    heroEyebrow: "Servidor 1803",
+    heroTitle: "JPC",
     heroBody: "One place to gather strategy, quick answers, growth paths and notes that usually get lost in chats, screenshots and scattered messages.",
     heroCtaGuides: "View guides",
     searchLabel: "Search",
@@ -72,12 +72,12 @@ const translations = {
     footerText: "Fan project to organize Kingshot content. Replace this text with credits, community links and a brand notice before publishing."
   },
   pt: {
-    brand: "Kingshot Brasil",
+    brand: "JPC KingShot",
     navGuides: "Guias",
     navPriorities: "Prioridades",
     navEvents: "Eventos",
-    heroEyebrow: "Tutoriais organizados para uma alianca internacional",
-    heroTitle: "Kingshot Brasil",
+    heroEyebrow: "Servidor 1803",
+    heroTitle: "JPC",
     heroBody: "Um lugar para reunir estrategias, respostas rapidas, rotas de evolucao e materiais que hoje ficam perdidos em chats, prints e anotacoes soltas.",
     heroCtaGuides: "Ver guias",
     searchLabel: "Buscar",
@@ -132,12 +132,12 @@ const translations = {
     footerText: "Projeto de fas para organizar conteudo de Kingshot. Troque este texto por creditos, links da sua comunidade e aviso de marca quando publicar."
   },
   ja: {
-    brand: "Kingshot Alliance Hub",
+    brand: "JPC KingShot",
     navGuides: "ガイド",
     navPriorities: "優先度",
     navEvents: "イベント",
-    heroEyebrow: "国際同盟のための整理されたチュートリアル",
-    heroTitle: "Kingshot Alliance Hub",
+    heroEyebrow: "Servidor 1803",
+    heroTitle: "JPC",
     heroBody: "チャット、スクリーンショット、メモに散らばりがちな戦略、回答、育成ルートを一か所にまとめます。",
     heroCtaGuides: "ガイドを見る",
     searchLabel: "検索",

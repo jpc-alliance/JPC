@@ -1,10 +1,10 @@
-# Kingshot Brasil
+# JPC KingShot
 
-Pagina estatica para organizar tutoriais, dicas e guias de Kingshot em um site simples para GitHub Pages.
+Pagina estatica da JPC no servidor 1803 para organizar regras, tutoriais, dicas e guias de KingShot em um site simples para GitHub Pages.
 
 ## Como publicar no GitHub Pages
 
-1. Crie um repositorio no GitHub, por exemplo `kingshot-brasil`.
+1. Crie um repositorio no GitHub, por exemplo `jpc-kingshot`.
 2. Envie estes arquivos para a raiz do repositorio.
 3. No GitHub, abra `Settings` > `Pages`.
 4. Em `Build and deployment`, escolha `Deploy from a branch`.
@@ -18,5 +18,3 @@ Pagina estatica para organizar tutoriais, dicas e guias de Kingshot em um site s
 - `styles.css`: cores, layout e responsividade.
 - `script.js`: filtro por categoria, busca e troca de idioma.
 - `assets/kingshot-strategy-map.svg`: imagem do topo.
-
-Troque `seu-email@exemplo.com` no `index.html` pelo seu email ou link de formulario.

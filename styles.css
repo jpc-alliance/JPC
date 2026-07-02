@@ -455,6 +455,104 @@ footer p {
   grid-template-columns: repeat(2, minmax(0, 1fr));
 }
 
+.rule-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+}
+
+.rule-columns > div {
+  padding: 14px;
+  background: rgba(255, 250, 241, 0.7);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.rule-columns h4 {
+  margin: 0 0 8px;
+  font-size: 0.95rem;
+}
+
+.danger-title {
+  color: var(--red);
+}
+
+.success-title {
+  color: var(--green);
+}
+
+.alliance-strip {
+  padding: 12px 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-weight: 900;
+}
+
+.compact-note,
+.callout-info {
+  margin-top: 10px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  font-weight: 700;
+}
+
+.compact-note {
+  background: rgba(200, 148, 47, 0.16);
+  color: #6d4a0d;
+}
+
+.callout-info {
+  background: rgba(40, 95, 122, 0.12);
+  color: var(--blue);
+}
+
+.hero-mode {
+  border-top: 4px solid var(--line);
+}
+
+.hero-mode > p {
+  font-size: 0.94rem;
+}
+
+.attack-mode {
+  border-top-color: var(--red);
+}
+
+.attack-mode h3 {
+  color: var(--red);
+}
+
+.defense-mode {
+  border-top-color: var(--green);
+}
+
+.defense-mode h3 {
+  color: var(--green);
+}
+
+.hero-reason-list {
+  padding-left: 20px;
+}
+
+.hero-reason-list li + li {
+  margin-top: 8px;
+}
+
+.season-meta,
+.bear-setup {
+  margin: 18px 0;
+}
+
+.season-meta {
+  border-left-color: var(--gold);
+}
+
+.bear-setup {
+  border-left-color: var(--blue);
+}
+
 .note {
   margin-top: 18px;
   padding: 14px 16px;
@@ -531,7 +629,8 @@ tr:last-child td {
   .counter-grid,
   .two-columns,
   .score-grid,
-  .rule-list {
+  .rule-list,
+  .rule-columns {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
@@ -548,7 +647,8 @@ tr:last-child td {
   .counter-grid,
   .two-columns,
   .score-grid,
-  .rule-list {
+  .rule-list,
+  .rule-columns {
     grid-template-columns: 1fr;
   }
 
@@ -578,4 +678,10 @@ tr:last-child td {
   color: var(--ink);
   margin-bottom: 12px;
   font-size: 1.3rem;
+}
+
+.message-block p:last-child,
+.message-block ul:last-child,
+.message-block ol:last-child {
+  margin-bottom: 0;
 }
