@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.class
+*.so
+
+# Arquivos de Dados e Bases Pesadas
+*.csv
+*.parquet
+*.pq
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Cache local
+_cache/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
