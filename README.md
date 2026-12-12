@@ -1,20 +1,22 @@
-# JPC KingShot
+# JPC · Hub da Aliança (K1803)
 
-Pagina estatica da JPC no servidor 1803 para organizar regras, tutoriais, dicas e guias de KingShot em um site simples para GitHub Pages.
+Site estático público da **JPC** no Kingshot — ranking (só nicks), recados/regras, guias e ciclo.
 
-## Como publicar no GitHub Pages
+**Sem IDs de jogador** e **sem links** para sites de coleta/intel.
 
-1. Crie um repositorio no GitHub, por exemplo `jpc-kingshot`.
-2. Envie estes arquivos para a raiz do repositorio.
-3. No GitHub, abra `Settings` > `Pages`.
-4. Em `Build and deployment`, escolha `Deploy from a branch`.
-5. Selecione a branch `main` e a pasta `/root`.
-6. Salve e aguarde o link do GitHub Pages aparecer.
+## Gerar (no projeto Kingshot)
 
-## Onde editar
+```bash
+python rodar.py alianca --publico
+```
 
-- `index.html`: conteudo da pagina, cards, secoes e links.
-- `guias.html`: guias organizados por regras fixas, estrategia, eventos e equipamentos, com paineis em ingles, portugues e japones.
-- `styles.css`: cores, layout e responsividade.
-- `script.js`: filtro por categoria, busca e troca de idioma.
-- `assets/kingshot-strategy-map.svg`: imagem do topo.
+Isso regenera `pages/index.html` e sincroniza este repositório (`My Projects/JPC`).
+
+## GitHub Pages
+
+- Org: [jpc-alliance](https://github.com/jpc-alliance)
+- Repo: [JPC](https://github.com/jpc-alliance/JPC)
+- Settings → Pages → Deploy from branch `main` / root
+- URL: https://jpc-alliance.github.io/JPC/
+
+A versão **completa** (com IDs) fica só local em `Kingshot/saida/alianca_jpc.html` e **não** sobe neste repo.
