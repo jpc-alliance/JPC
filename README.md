@@ -1,6 +1,6 @@
 # JPC · Hub da Aliança (K1803)
 
-Site estático público da **JPC** no Kingshot — ranking (só nicks), recados/regras, guias e ciclo.
+Site estático público da **JPC** no Kingshot — ranking (só nicks), recados/regras (avisos de chat ≤512 + mails) e ciclo.
 
 **Sem IDs de jogador** e **sem links** para sites de coleta/intel.
 
